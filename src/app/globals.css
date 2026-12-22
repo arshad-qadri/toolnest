@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --background: #f8faff; --foreground: #101828; --muted: #667085; --line: #e5eaf4; --card: #ffffff; }
+.dark { --background: #0c1120; --foreground: #f5f7fb; --muted: #a7b0c3; --line: #26304a; --card: #121a2d; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--background); color: var(--foreground); font-family: var(--font-inter), Arial, sans-serif; }
+a, button, input, textarea, select { -webkit-tap-highlight-color: transparent; }
+::selection { background: #dce5ff; color: #163ba9; }
+.dark ::selection { background: #273b83; color: #fff; }
+.container-wide { width: min(1160px, calc(100% - 32px)); margin-inline: auto; }
+.surface { background: var(--card); border: 1px solid var(--line); }
+.muted { color: var(--muted); }
+.gradient-text { background: linear-gradient(115deg, #3158f5 0%, #7848e8 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.grid-pattern { background-image: linear-gradient(rgba(49,88,245,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(49,88,245,.05) 1px, transparent 1px); background-size: 28px 28px; }
+.dark .grid-pattern { background-image: linear-gradient(rgba(130,145,210,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(130,145,210,.08) 1px, transparent 1px); }
+.focus-ring:focus-visible { outline: 3px solid rgba(49,88,245,.3); outline-offset: 2px; }
+@keyframes float-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.animate-float-in { animation: float-in .45s ease both; }
+
+@layer components {
+  .field { @apply w-full rounded-xl border px-4 py-3 text-sm outline-none transition; background: var(--card); border-color: var(--line); color: var(--foreground); }
+  .field:focus { border-color: #3158f5; box-shadow: 0 0 0 3px rgba(49,88,245,.12); }
+  .btn-primary { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-50; background: linear-gradient(115deg, #3158f5, #7848e8); }
+  .btn-secondary { @apply inline-flex items-center justify-center gap-2 rounded-xl border px-4 py-3 text-sm font-semibold transition hover:-translate-y-0.5; background: var(--card); border-color: var(--line); color: var(--foreground); }
+  .eyebrow { @apply text-xs font-bold uppercase tracking-[.18em]; color: #3158f5; }
+}

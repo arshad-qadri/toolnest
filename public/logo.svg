@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" role="img" aria-labelledby="title desc">
+  <title id="title">ToolNest</title>
+  <desc id="desc">ToolNest logo with a blue and purple sparkle icon</desc>
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#3158f5"/><stop offset="1" stop-color="#7848e8"/></linearGradient></defs>
+  <rect x="4" y="4" width="72" height="72" rx="20" fill="url(#g)"/>
+  <path fill="white" d="m40 15 4.3 15.7L60 35l-15.7 4.3L40 55l-4.3-15.7L20 35l15.7-4.3L40 15Zm17 31 2 7.3L66 55l-7 1.9L57 64l-2-7.1-7-1.9 7-1.7L57 46Z"/>
+  <text x="94" y="52" fill="#101828" font-family="Arial, sans-serif" font-size="37" font-weight="700">ToolNest</text>
+</svg>

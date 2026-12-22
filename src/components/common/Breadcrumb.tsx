@@ -1,0 +1,2 @@
+import Link from 'next/link'
+export default function Breadcrumb({ name, category }: { name: string; category: string }) { return <nav aria-label="Breadcrumb" className="mb-6 text-sm text-[var(--muted)]"><Link href="/">Home</Link><span className="mx-2">/</span><Link href={`/categories/${category.toLowerCase().replaceAll(' ', '-')}`}>{category}</Link><span className="mx-2">/</span><span className="text-[var(--foreground)]">{name}</span></nav> }

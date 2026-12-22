@@ -1,0 +1,2 @@
+import Link from 'next/link'
+export default function NotFound() { return <main className="container-wide flex min-h-[60vh] flex-col items-center justify-center py-20 text-center"><p className="eyebrow">404</p><h1 className="mt-3 text-4xl font-bold">That tool wandered off.</h1><p className="mt-4 text-[var(--muted)]">The page you requested does not exist or has moved.</p><Link href="/tools" className="btn-primary mt-8">Browse all tools</Link></main> }

@@ -1,0 +1,5 @@
+import Link from 'next/link'
+import { ArrowUpRight } from 'lucide-react'
+import type { ToolDefinition } from '@/types/tool'
+
+export default function ToolCard({ tool }: { tool: ToolDefinition }) { const Icon = tool.icon; return <Link href={`/tools/${tool.slug}`} className="surface group rounded-2xl p-5 shadow-[0_8px_30px_rgba(28,39,76,.04)] transition duration-300 hover:-translate-y-1 hover:border-[#b9c8ff] hover:shadow-soft"><div className="flex items-start justify-between"><span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#eef2ff] text-[#3158f5] dark:bg-[#1d2b60]"><Icon size={21} /></span><ArrowUpRight className="text-[var(--muted)] transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#3158f5]" size={18} /></div><h3 className="mt-5 font-semibold">{tool.name}</h3><p className="mt-2 min-h-[42px] text-sm leading-6 text-[var(--muted)]">{tool.description}</p><span className="mt-4 inline-block text-xs font-semibold text-[#3158f5]">{tool.category}</span></Link> }

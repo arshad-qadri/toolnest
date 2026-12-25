@@ -8,8 +8,8 @@ import { siteName } from '@/lib/utils'
 export default function Header() {
   const [dark, setDark] = useState(false)
   const [open, setOpen] = useState(false)
-  useEffect(() => { const saved = localStorage.getItem('toolnest-theme'); const isDark = saved === 'dark'; document.documentElement.classList.toggle('dark', isDark); requestAnimationFrame(() => setDark(isDark)) }, [])
-  const toggleTheme = () => { const next = !dark; setDark(next); document.documentElement.classList.toggle('dark', next); localStorage.setItem('toolnest-theme', next ? 'dark' : 'light') }
+  useEffect(() => { const saved = localStorage.getItem('aq-utility-lab-theme'); const isDark = saved === 'dark'; document.documentElement.classList.toggle('dark', isDark); requestAnimationFrame(() => setDark(isDark)) }, [])
+  const toggleTheme = () => { const next = !dark; setDark(next); document.documentElement.classList.toggle('dark', next); localStorage.setItem('aq-utility-lab-theme', next ? 'dark' : 'light') }
   const nav = [['Home', '/'], ['All Tools', '/tools'], ['Image Tools', '/categories/image-tools'], ['Text Tools', '/categories/text-tools'], ['Calculators', '/categories/calculators'], ['Developer Tools', '/categories/developer-tools']]
   return <header className="sticky top-0 z-50 border-b border-[var(--line)] bg-[var(--background)]/90 backdrop-blur-xl"><div className="container-wide flex h-[72px] items-center justify-between gap-6">
     <Link href="/" className="focus-ring flex items-center gap-2.5 font-bold tracking-tight" onClick={() => setOpen(false)}><span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-[#3158f5] to-[#7848e8] text-white shadow-md"><Sparkles size={18} /></span><span className="text-lg">{siteName}<span className="text-[#3158f5]">.</span></span></Link>

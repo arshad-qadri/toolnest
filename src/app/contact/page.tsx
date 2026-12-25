@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { Mail } from 'lucide-react'
 import { pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = pageMetadata('Contact ToolNest', 'Contact ToolNest by email for questions, feedback and tool suggestions.', '/contact')
+export const metadata: Metadata = pageMetadata('Contact AQ Utility Lab', 'Contact AQ Utility Lab by email for questions, feedback and tool suggestions.', '/contact')
 
 export default function ContactPage() {
   const email = process.env.NEXT_PUBLIC_CONTACT_EMAIL

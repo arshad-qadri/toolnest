@@ -1,7 +1,7 @@
 import { ImageResponse } from 'next/og'
 import { seoConfig } from '@/lib/seo'
 
-export const alt = 'ToolNest — Free Online Tools'
+export const alt = 'AQ Utility Lab — Free Online Tools'
 export const size = { width: 1200, height: 630 }
 export const contentType = 'image/png'
 

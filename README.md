@@ -1,6 +1,6 @@
-# ToolNest
+# AQ Utility Lab
 
-ToolNest is a production-minded Next.js App Router site for free online image, text, QR and calculator tools. Image conversion and QR generation happen in the browser; no upload API or database is required.
+AQ Utility Lab is a production-minded Next.js App Router site for free online image, text, QR and calculator tools. Image conversion and QR generation happen in the browser; no upload API or database is required.
 
 ## Stack
 
@@ -31,7 +31,7 @@ npm run start
 
 ## Environment variables
 
-The production domain is `https://tools.arshadqadri.site`, separate from the parent portfolio at `https://arshadqadri.site`. `NEXT_PUBLIC_SITE_URL` controls canonical URLs and sitemap URLs; keep it set to the production domain on Vercel. `NEXT_PUBLIC_SITE_NAME` controls the brand name. `NEXT_PUBLIC_CONTACT_EMAIL` enables a visible email link on the contact page.
+The production domain is `https://tools.arshadqadri.site`, separate from the parent portfolio at `https://arshadqadri.site`. `NEXT_PUBLIC_SITE_URL` controls canonical URLs and sitemap URLs; keep it set to the production domain on Vercel. `NEXT_PUBLIC_SITE_NAME` controls the brand name and defaults to `AQ Utility Lab`. `NEXT_PUBLIC_CONTACT_EMAIL` enables a visible email link on the contact page.
 
 Analytics is opt-in through `NEXT_PUBLIC_GA_ID`. The reusable ad slot is disabled by default and only displays a real ad label when both `NEXT_PUBLIC_ADSENSE_ENABLED=true` and `NEXT_PUBLIC_ADSENSE_CLIENT_ID` are configured. Add consent management appropriate to your audience before loading advertising or analytics.
 
